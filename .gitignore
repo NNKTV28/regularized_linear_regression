@@ -6,5 +6,4 @@ dist/
 build/
 .env
 .venv/
-*.pkl
 .ipynb_checkpoints/
